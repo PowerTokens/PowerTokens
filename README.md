@@ -4,7 +4,7 @@
 
 ## 🎬 Video Studio 1.23.0 — free & open source
 
-<a href="https://github.com/PowerTokens/video-studio"><img src="https://raw.githubusercontent.com/PowerTokens/video-studio/main/docs/images/showcase-locker.gif" width="480" alt="Clip generated with Wan 3.0 in PowerTokens Video Studio"></a>
+<a href="https://github.com/PowerTokens/video-studio"><img src="https://raw.githubusercontent.com/PowerTokens/video-studio/main/docs/images/showcase-boulevard.gif" width="480" alt="Clip generated with Wan 3.0 in PowerTokens Video Studio"></a>
 
 Chat / 对话出片, batch, compare and storyboard videos with Wan · Seedance · Kling and more. Seedance 2.0 Mini is the default model and leads the picker (same on the web). On the Generate tab, you can also ask AI to help plan the prompt. Available on the web, on Windows, and as an unsigned Mac Beta for Apple silicon and Intel. After you sign in, you can top up credits in the app — on the web and on the desktop. Credit and sign-in errors show plain messages with top-up and re-login buttons; free chat stays quieter when billing rejects a request.
 
