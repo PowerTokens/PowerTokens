@@ -10,7 +10,7 @@ Chat / 对话出片, batch, compare and storyboard videos with Wan · Seedance �
 
 **[▶ Open the web app](https://powertokens.github.io/video-studio-web/)** · **[⬇ Windows](https://github.com/PowerTokens/video-studio/releases/latest/download/PowerTokensVideoStudio.exe)** · **[⬇ Mac (Apple silicon and Intel, unsigned Beta)](https://github.com/PowerTokens/video-studio/releases/latest/download/PowerTokensVideoStudio-macOS-arm64.dmg)** · **[Sign up](https://www.powertokens.ai/?utm_source=github&utm_medium=profile&utm_campaign=org)**
 
-International cards and PayPal are supported; no Chinese phone number is required, and one key works across all models.
+International cards and PayPal are supported; no phone number is required, and one key works across all models.
 
 If you use Video Studio, a star on [video-studio](https://github.com/PowerTokens/video-studio) helps other people find it.
 
@@ -66,4 +66,4 @@ magpie import 'magpie://import?name=PowerTokens&chat=https://api.powertokens.ai/
 
 ---
 
-中文：PowerTokens 一个接口调用国产视频 / 图像 / 大模型，以及 Claude、GPT、Gemini 等海外模型，无需国内账号，支持国际信用卡或 PayPal，无需中国手机号，一个 Key 调用全部模型 · [网页版 Video Studio](https://powertokens.github.io/video-studio-web/)（1.23.0：对话出片、Seedance 2.0 Mini 为默认模型、生成页 AI 构思、应用内充值；余额或登录出错时提供充值和重新登录按钮，免费对话在计费拒绝时更安静）· [Windows 桌面版](https://github.com/PowerTokens/video-studio/releases/latest/download/PowerTokensVideoStudio.exe) · [Mac Beta（Apple 芯片和 Intel 芯片通用）](https://github.com/PowerTokens/video-studio/releases/latest/download/PowerTokensVideoStudio-macOS-arm64.dmg)（桌面版同样支持应用内充值）· [文档](https://docs.powertokens.ai/?utm_source=github&utm_medium=profile&utm_campaign=org) · [客户端配置合集](https://github.com/PowerTokens/client-cookbook) · [用量看板](https://powertokens.github.io/pt-usage-dashboard/) · 如果觉得 Video Studio 有用，欢迎给 [video-studio](https://github.com/PowerTokens/video-studio) 点个星。
+中文：PowerTokens 一个接口调用国产视频 / 图像 / 大模型，以及 Claude、GPT、Gemini 等海外模型，无需国内账号，支持国际信用卡或 PayPal，无需手机号，一个 Key 调用全部模型 · [网页版 Video Studio](https://powertokens.github.io/video-studio-web/)（1.23.0：对话出片、Seedance 2.0 Mini 为默认模型、生成页 AI 构思、应用内充值；余额或登录出错时提供充值和重新登录按钮，免费对话在计费拒绝时更安静）· [Windows 桌面版](https://github.com/PowerTokens/video-studio/releases/latest/download/PowerTokensVideoStudio.exe) · [Mac Beta（Apple 芯片和 Intel 芯片通用）](https://github.com/PowerTokens/video-studio/releases/latest/download/PowerTokensVideoStudio-macOS-arm64.dmg)（桌面版同样支持应用内充值）· [文档](https://docs.powertokens.ai/?utm_source=github&utm_medium=profile&utm_campaign=org) · [客户端配置合集](https://github.com/PowerTokens/client-cookbook) · [用量看板](https://powertokens.github.io/pt-usage-dashboard/) · 如果觉得 Video Studio 有用，欢迎给 [video-studio](https://github.com/PowerTokens/video-studio) 点个星。
